@@ -1,5 +1,5 @@
 {
-    "name": "slack/slackapi-sdk",
+    "name": "slack-api-apimatic/slackapi-sdk",
     "description": "Slack API SDK",
     "type": "library",
     "keywords": [],
